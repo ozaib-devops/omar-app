@@ -2,7 +2,7 @@ export const handler = async (event) => {
   // TODO implement
   const response = {
     statusCode: 200,
-    body: JSON.stringify('Retesting this pipeline and checking if it works'),
+    body: JSON.stringify('test before demo'),
   };
   return response;
 };
